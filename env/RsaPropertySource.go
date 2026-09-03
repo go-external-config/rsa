@@ -23,7 +23,7 @@ const RSA_VALUE_PREFIX = "RSA:"
 //
 // Initialize at the beginning of the main package:
 //
-//	_ = env.Instance().WithPropertySource(env.NewRsaPropertySource())
+//	import _ "github.com/go-external-config/rsa"
 //
 // Provide rsa.privateKey.path property to a PEM file to decrypt properties on a target environment.
 //
